@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" role="img" aria-labelledby="title desc">
+<title id="title">TEXORA Instagram launch creative</title><desc id="desc">Square indigo and ivory launch poster with woven-line motif and brand message.</desc>
+<defs><pattern id="weave" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M0 10H42M0 31H42M10 0V42M31 0V42" stroke="#d8b49b" stroke-width="3" opacity=".35"/></pattern><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#172b4d"/><stop offset="1" stop-color="#304d68"/></linearGradient></defs>
+<rect width="1080" height="1080" fill="#f6f1e8"/><rect x="50" y="50" width="980" height="980" rx="34" fill="url(#bg)"/>
+<rect x="50" y="50" width="980" height="980" rx="34" fill="url(#weave)"/>
+<g fill="#f6f1e8" font-family="Arial,Helvetica,sans-serif">
+<text x="110" y="175" font-size="38" letter-spacing="12">TEXORA</text>
+<text x="110" y="420" font-size="105" font-weight="700">WEAVE YOUR</text>
+<text x="110" y="535" font-size="105" font-weight="700">EVERYDAY.</text>
+<text x="115" y="625" font-size="34" letter-spacing="3">TEXTILE STORIES, MADE TO LIVE IN.</text>
+<text x="115" y="885" font-size="30" letter-spacing="4">CRAFTED FOR EVERYDAY STORIES</text>
+</g>
+<path d="M115 700H965" stroke="#c77c56" stroke-width="8"/>
+<g transform="translate(790 690)"><circle cx="90" cy="90" r="105" fill="#c77c56"/><path d="M20 50H160M20 90H160M20 130H160M50 20V160M90 20V160M130 20V160" stroke="#f6f1e8" stroke-width="8"/></g>
+</svg>
