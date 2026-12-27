@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" role="img" aria-labelledby="title desc">
+<title id="title">TEXORA logo</title><desc id="desc">Indigo geometric woven mark with TEXORA wordmark and Crafted for Everyday Stories tagline.</desc>
+<rect width="900" height="260" rx="28" fill="#f6f1e8"/>
+<g transform="translate(42 35)">
+<rect x="0" y="0" width="190" height="190" rx="28" fill="#172b4d"/>
+<path d="M35 45H155M35 75H155M35 105H155M35 135H155" stroke="#f6f1e8" stroke-width="12" stroke-linecap="round"/>
+<path d="M55 25V165M85 25V165M115 25V165M145 25V165" stroke="#c77c56" stroke-width="9" stroke-linecap="round"/>
+<path d="M35 45L55 25M95 75L115 55M35 135L55 115M125 165L145 145" stroke="#f6f1e8" stroke-width="8"/>
+</g>
+<text x="270" y="139" font-family="Arial, Helvetica, sans-serif" font-size="100" font-weight="700" letter-spacing="8" fill="#172b4d">TEXORA</text>
+<text x="276" y="190" font-family="Arial, Helvetica, sans-serif" font-size="25" letter-spacing="4" fill="#a65f43">CRAFTED FOR EVERYDAY STORIES</text>
+</svg>
